@@ -1,0 +1,75 @@
+=== PAYMENT REQUEST ===
+Time: 2025-10-27 08:28:12
+Method: POST
+POST Data: Array
+(
+)
+
+Warning: No booking_id, using temporary: temp_1761550092
+Warning: Invalid user_id, using default: 1
+Warning: Invalid amount, using default: 100
+Warning: No payment_mode, using default: CARD
+Warning: No hotel name, using default: Unknown Hotel
+Warning: No place type, using default: hotel
+Info: No transaction_id provided, generated: TXN17615500925852
+Processing payment - Booking: temp_1761550092, User: 1, Amount: 100, Mode: CARD, Status(in): , Status(norm): completed
+Payment failed to record: Cannot add or update a child row: a foreign key constraint fails (`manusaipdd`.`payments`, CONSTRAINT `payments_ibfk_1` FOREIGN KEY (`booking_id`) REFERENCES `bookings` (`id`))
+=== PAYMENT END ===
+
+=== PAYMENT REQUEST ===
+Time: 2025-10-27 08:29:04
+Method: POST
+POST Data: Array
+(
+    [booking_id] => 1
+    [user_id] => 10
+    [amount] => 1999.99
+    [payment_mode] => UPI
+    [transaction_id] => TXN12345
+    [status] => SUCCESS
+    [hotel_name] => GrandStay
+    [place_type] => resort
+)
+
+Processing payment - Booking: 1, User: 10, Amount: 1999.99, Mode: UPI, Status(in): SUCCESS, Status(norm): completed
+Payment recorded successfully: TXN12345 | status: completed
+=== PAYMENT END ===
+
+=== PAYMENT REQUEST ===
+Time: 2025-10-27 08:33:47
+Method: POST
+POST Data: Array
+(
+    [booking_id] => 2
+    [user_id] => 11
+    [amount] => 3499.50
+    [payment_mode] => VISA
+    [transaction_id] => TXN67890
+    [status] => SUCCESS
+    [hotel_name] => RoyalHeights
+    [place_type] => hotel
+)
+
+Processing payment - Booking: 2, User: 11, Amount: 3499.50, Mode: VISA, Status(in): SUCCESS, Status(norm): completed
+Payment failed to record: Cannot add or update a child row: a foreign key constraint fails (`manusaipdd`.`payments`, CONSTRAINT `payments_ibfk_1` FOREIGN KEY (`booking_id`) REFERENCES `bookings` (`id`))
+=== PAYMENT END ===
+
+=== PAYMENT REQUEST ===
+Time: 2025-10-27 09:04:07
+Method: POST
+POST Data: Array
+(
+    [booking_id] => 72
+    [user_id] => 11
+    [amount] => 3499.50
+    [payment_mode] => VISA
+    [transaction_id] => TXN67890
+    [status] => SUCCESS
+    [hotel_name] => RoyalHeights
+    [place_type] => hotel
+)
+
+Processing payment - Booking: 72, User: 11, Amount: 3499.50, Mode: VISA, Room: RoyalHeights, Status(in): SUCCESS, Status(norm): completed
+Payment recorded successfully: TXN67890 | status: completed
+=== PAYMENT END ===
+

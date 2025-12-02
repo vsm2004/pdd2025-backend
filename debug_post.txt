@@ -1,0 +1,1745 @@
+2025-10-09 17:39:08 - ----- NEW REQUEST STARTED -----
+2025-10-09 17:39:08 - POST Data: Array
+(
+    [user_id] => 123
+    [place_id] => 45
+    [room_name] => Deluxe Suite
+    [place_type] => hotel
+    [price] => 199.99
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-12
+    [location] => NYC
+    [features] => Free WiFi,Room Service
+)
+
+2025-10-09 17:39:08 - GET Data: Array
+(
+)
+
+2025-10-09 17:39:08 - SQL Prepare Error: Unknown column 'check_in' in 'field list'
+2025-10-09 17:42:18 - ----- NEW REQUEST STARTED -----
+2025-10-09 17:42:18 - POST Data: Array
+(
+    [user_id] => 123
+    [place_id] => 45
+    [room_name] => Deluxe Suite
+    [place_type] => hotel
+    [price] => 199.99
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-12
+    [location] => NYC
+    [features] => Free WiFi,Room Service
+)
+
+2025-10-09 17:42:18 - GET Data: Array
+(
+)
+
+2025-10-09 17:42:18 - SQL Prepare Error: Unknown column 'check_in' in 'field list'
+2025-10-09 17:47:58 - ----- NEW REQUEST STARTED -----
+2025-10-09 17:47:58 - POST Data: Array
+(
+    [user_id] => 123
+    [place_id] => 45
+    [room_name] => Deluxe Suite
+    [place_type] => hotel
+    [price] => 199.99
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-12
+    [location] => NYC
+    [features] => Free WiFi,Room Service
+)
+
+2025-10-09 17:47:58 - GET Data: Array
+(
+)
+
+2025-10-09 17:47:58 - SQL Prepare Error: Unknown column 'check_in' in 'field list'
+2025-10-09 18:18:40 - ----- NEW REQUEST STARTED -----
+2025-10-09 18:18:40 - POST Data: Array
+(
+    [user_id] => 123
+    [place_id] => 45
+    [room_name] => Deluxe Suite
+    [place_type] => hotel
+    [price] => 199.99
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-12
+    [location] => NYC
+    [features] => Free WiFi,Room Service
+)
+
+2025-10-09 18:18:40 - GET Data: Array
+(
+)
+
+2025-10-09 18:18:40 - SQL Prepare Error: Unknown column 'check_in' in 'field list'
+2025-10-09 18:28:05 - ----- NEW REQUEST STARTED -----
+2025-10-09 18:28:05 - POST Data: Array
+(
+    [user_id] => 138523524
+    [hotel_name] => Explorer Travels Santiago
+    [place_type] => vacation
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-11
+    [guests] => 1
+    [rooms] => 1
+    [total_price] => 466.36
+)
+
+2025-10-09 18:28:05 - GET Data: Array
+(
+)
+
+2025-10-09 18:28:05 - ERROR: Missing one or more required fields.
+2025-10-09 18:28:06 - ----- NEW REQUEST STARTED -----
+2025-10-09 18:28:06 - POST Data: Array
+(
+    [user_id] => 138523524
+    [hotel_name] => Explorer Travels Santiago
+    [place_type] => vacation
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-11
+    [guests] => 1
+    [rooms] => 1
+    [total_price] => 466.36
+)
+
+2025-10-09 18:28:06 - GET Data: Array
+(
+)
+
+2025-10-09 18:28:06 - ERROR: Missing one or more required fields.
+2025-10-09 18:28:13 - ----- NEW REQUEST STARTED -----
+2025-10-09 18:28:13 - POST Data: Array
+(
+    [user_id] => 138523524
+    [hotel_name] => Business Residency Santiago
+    [place_type] => business
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-11
+    [guests] => 1
+    [rooms] => 1
+    [total_price] => 305.08
+)
+
+2025-10-09 18:28:13 - GET Data: Array
+(
+)
+
+2025-10-09 18:28:13 - ERROR: Missing one or more required fields.
+2025-10-09 19:17:21 - ----- NEW REQUEST STARTED -----
+2025-10-09 19:17:21 - POST Data: Array
+(
+    [user_id] => 123
+    [place_id] => 45
+    [room_name] => Deluxe Suite
+    [place_type] => hotel
+    [price] => 199.99
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-12
+    [location] => NYC
+    [features] => Free WiFi,Room Service
+)
+
+2025-10-09 19:17:21 - GET Data: Array
+(
+)
+
+2025-10-09 19:17:21 - SUCCESS: Booking inserted successfully! ID: 23
+2025-10-09 19:17:45 - ----- NEW REQUEST STARTED -----
+2025-10-09 19:17:45 - POST Data: Array
+(
+    [user_id] => 123
+    [place_id] => 45
+    [room_name] => Deluxe Suite
+    [place_type] => hotel
+    [price] => 199.99
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-12
+    [location] => NYC
+    [features] => Free WiFi,Room Service
+)
+
+2025-10-09 19:17:45 - GET Data: Array
+(
+)
+
+2025-10-09 19:17:45 - SUCCESS: Booking inserted successfully! ID: 24
+2025-10-09 19:50:09 - ----- NEW REQUEST STARTED -----
+2025-10-09 19:50:09 - POST Data: Array
+(
+    [user_id] => 138523524
+    [hotel_name] => Sun Spa Athens
+    [place_type] => resort
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-11
+    [guests] => 1
+    [rooms] => 1
+    [total_price] => 391.32
+)
+
+2025-10-09 19:50:09 - GET Data: Array
+(
+)
+
+2025-10-09 19:50:09 - ERROR: Missing one or more required fields.
+2025-10-09 19:50:11 - ----- NEW REQUEST STARTED -----
+2025-10-09 19:50:11 - POST Data: Array
+(
+    [user_id] => 138523524
+    [hotel_name] => Sun Spa Athens
+    [place_type] => resort
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-11
+    [guests] => 1
+    [rooms] => 1
+    [total_price] => 391.32
+)
+
+2025-10-09 19:50:11 - GET Data: Array
+(
+)
+
+2025-10-09 19:50:11 - ERROR: Missing one or more required fields.
+2025-10-09 19:50:19 - ----- NEW REQUEST STARTED -----
+2025-10-09 19:50:19 - POST Data: Array
+(
+    [user_id] => 138523524
+    [hotel_name] => Sun Spa Athens
+    [place_type] => resort
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-11
+    [guests] => 1
+    [rooms] => 1
+    [total_price] => 391.32
+)
+
+2025-10-09 19:50:19 - GET Data: Array
+(
+)
+
+2025-10-09 19:50:19 - ERROR: Missing one or more required fields.
+2025-10-09 19:50:32 - ----- NEW REQUEST STARTED -----
+2025-10-09 19:50:32 - POST Data: Array
+(
+    [user_id] => 138523524
+    [hotel_name] => Sun Spa Athens
+    [place_type] => resort
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-11
+    [guests] => 1
+    [rooms] => 1
+    [total_price] => 391.32
+)
+
+2025-10-09 19:50:32 - GET Data: Array
+(
+)
+
+2025-10-09 19:50:32 - ERROR: Missing one or more required fields.
+2025-10-09 19:50:35 - ----- NEW REQUEST STARTED -----
+2025-10-09 19:50:35 - POST Data: Array
+(
+    [user_id] => 138523524
+    [hotel_name] => Sun Spa Athens
+    [place_type] => resort
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-11
+    [guests] => 1
+    [rooms] => 1
+    [total_price] => 391.32
+)
+
+2025-10-09 19:50:35 - GET Data: Array
+(
+)
+
+2025-10-09 19:50:35 - ERROR: Missing one or more required fields.
+2025-10-09 19:51:06 - ----- NEW REQUEST STARTED -----
+2025-10-09 19:51:06 - POST Data: Array
+(
+    [user_id] => 138523524
+    [hotel_name] => Sun Spa Athens
+    [place_type] => resort
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-11
+    [guests] => 1
+    [rooms] => 1
+    [total_price] => 391.32
+)
+
+2025-10-09 19:51:06 - GET Data: Array
+(
+)
+
+2025-10-09 19:51:06 - ERROR: Missing one or more required fields.
+2025-10-09 19:51:14 - ----- NEW REQUEST STARTED -----
+2025-10-09 19:51:14 - POST Data: Array
+(
+    [user_id] => 138523524
+    [hotel_name] => Golden Inn Athens
+    [place_type] => hotel
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-11
+    [guests] => 1
+    [rooms] => 1
+    [total_price] => 675.80
+)
+
+2025-10-09 19:51:14 - GET Data: Array
+(
+)
+
+2025-10-09 19:51:14 - ERROR: Missing one or more required fields.
+2025-10-09 20:17:22 - ----- NEW REQUEST STARTED -----
+2025-10-09 20:17:22 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => resort_flask_0
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 130
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-11
+    [location] => Athens
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-09 20:17:22 - GET Data: Array
+(
+)
+
+2025-10-09 20:17:22 - SUCCESS: Booking inserted successfully! ID: 25
+2025-10-09 20:17:29 - ----- NEW REQUEST STARTED -----
+2025-10-09 20:17:29 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => resort_flask_0
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 130
+    [check_in] => 2025-10-10
+    [check_out] => 2025-10-11
+    [location] => Athens
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-09 20:17:29 - GET Data: Array
+(
+)
+
+2025-10-09 20:17:29 - SUCCESS: Booking inserted successfully! ID: 26
+2025-10-09 20:31:54 - ----- NEW REQUEST STARTED -----
+2025-10-09 20:31:54 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => resort_flask_1
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 336
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-09 20:31:54 - GET Data: Array
+(
+)
+
+2025-10-09 20:31:54 - SUCCESS: Booking inserted successfully! ID: 27
+2025-10-09 21:00:36 - ----- NEW REQUEST STARTED -----
+2025-10-09 21:00:36 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => resort_flask_1
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 336
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-09 21:00:36 - GET Data: Array
+(
+)
+
+2025-10-09 21:00:36 - SUCCESS: Booking inserted successfully! ID: 28
+2025-10-09 21:03:23 - ----- NEW REQUEST STARTED -----
+2025-10-09 21:03:23 - POST Data: Array
+(
+)
+
+2025-10-09 21:03:23 - GET Data: Array
+(
+)
+
+2025-10-09 21:03:23 - ERROR: Missing one or more required fields.
+2025-10-09 21:05:35 - ----- NEW REQUEST STARTED -----
+2025-10-09 21:05:35 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 60
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 530
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Goa
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-09 21:05:35 - GET Data: Array
+(
+)
+
+2025-10-09 21:05:35 - SUCCESS: Booking inserted successfully! ID: 29
+2025-10-09 21:23:03 - ----- NEW REQUEST STARTED -----
+2025-10-09 21:23:03 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => resort_flask_2
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 171
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-09 21:23:03 - GET Data: Array
+(
+)
+
+2025-10-09 21:23:03 - SUCCESS: Booking inserted successfully! ID: 30
+2025-10-09 21:33:53 - ----- NEW REQUEST STARTED -----
+2025-10-09 21:33:53 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 410
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 547
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => ulaanbaatar
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-09 21:33:53 - GET Data: Array
+(
+)
+
+2025-10-09 21:33:53 - SUCCESS: Booking inserted successfully! ID: 31
+2025-10-09 21:49:02 - ----- NEW REQUEST STARTED -----
+2025-10-09 21:49:02 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => resort_flask_2
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 530
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Goa
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-09 21:49:02 - GET Data: Array
+(
+)
+
+2025-10-09 21:49:02 - SUCCESS: Booking inserted successfully! ID: 32
+2025-10-09 22:06:55 - ----- NEW REQUEST STARTED -----
+2025-10-09 22:06:55 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => resort_flask_3
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 167
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-09 22:06:55 - GET Data: Array
+(
+)
+
+2025-10-09 22:06:55 - SUCCESS: Booking inserted successfully! ID: 33
+2025-10-10 03:46:42 - ----- NEW REQUEST STARTED -----
+2025-10-10 03:46:42 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => business_flask_1
+    [room_name] => Default Room
+    [place_type] => business
+    [price] => 373
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Goa
+    [features] => • Business Center
+• Meeting Rooms
+• High-Speed WiFi
+• Concierge Service
+• Airport Shuttle
+)
+
+2025-10-10 03:46:42 - GET Data: Array
+(
+)
+
+2025-10-10 03:46:42 - SUCCESS: Booking inserted successfully! ID: 34
+2025-10-10 03:47:08 - ----- NEW REQUEST STARTED -----
+2025-10-10 03:47:08 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => resort_flask_0
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 282
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Goa
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-10 03:47:08 - GET Data: Array
+(
+)
+
+2025-10-10 03:47:08 - SUCCESS: Booking inserted successfully! ID: 35
+2025-10-10 03:55:02 - ----- NEW REQUEST STARTED -----
+2025-10-10 03:55:02 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => resort_flask_3
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 167
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-10 03:55:02 - GET Data: Array
+(
+)
+
+2025-10-10 03:55:02 - SUCCESS: Booking inserted successfully! ID: 36
+2025-10-10 04:06:03 - ----- NEW REQUEST STARTED -----
+2025-10-10 04:06:03 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => hotel_flask_32
+    [room_name] => Default Room
+    [place_type] => hotel
+    [price] => 311
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => New York
+    [features] => • Free WiFi
+• Air Conditioning
+• Room Service
+• Swimming Pool
+• Fitness Center
+)
+
+2025-10-10 04:06:03 - GET Data: Array
+(
+)
+
+2025-10-10 04:06:03 - SUCCESS: Booking inserted successfully! ID: 37
+2025-10-10 04:23:48 - ----- NEW REQUEST STARTED -----
+2025-10-10 04:23:48 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => resort_flask_1
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 336
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-10 04:23:48 - GET Data: Array
+(
+)
+
+2025-10-10 04:23:48 - SUCCESS: Booking inserted successfully! ID: 38
+2025-10-10 05:53:21 - ----- NEW REQUEST STARTED -----
+2025-10-10 05:53:21 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 120
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 0
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Tokyo
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-10 05:53:21 - GET Data: Array
+(
+)
+
+2025-10-10 05:53:21 - ERROR: Missing one or more required fields.
+2025-10-10 05:53:59 - ----- NEW REQUEST STARTED -----
+2025-10-10 05:53:59 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 152
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 0
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Tokyo
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-10 05:53:59 - GET Data: Array
+(
+)
+
+2025-10-10 05:53:59 - ERROR: Missing one or more required fields.
+2025-10-10 05:54:02 - ----- NEW REQUEST STARTED -----
+2025-10-10 05:54:02 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 152
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 0
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Tokyo
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-10 05:54:02 - GET Data: Array
+(
+)
+
+2025-10-10 05:54:02 - ERROR: Missing one or more required fields.
+2025-10-10 05:54:20 - ----- NEW REQUEST STARTED -----
+2025-10-10 05:54:20 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 152
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 0
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Tokyo
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-10 05:54:20 - GET Data: Array
+(
+)
+
+2025-10-10 05:54:20 - ERROR: Missing one or more required fields.
+2025-10-10 05:54:21 - ----- NEW REQUEST STARTED -----
+2025-10-10 05:54:21 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 152
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 0
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Tokyo
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-10 05:54:21 - GET Data: Array
+(
+)
+
+2025-10-10 05:54:21 - ERROR: Missing one or more required fields.
+2025-10-10 05:54:22 - ----- NEW REQUEST STARTED -----
+2025-10-10 05:54:22 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 152
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 0
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Tokyo
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-10 05:54:22 - GET Data: Array
+(
+)
+
+2025-10-10 05:54:22 - ERROR: Missing one or more required fields.
+2025-10-10 05:54:34 - ----- NEW REQUEST STARTED -----
+2025-10-10 05:54:34 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 152
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 0
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Tokyo
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-10 05:54:34 - GET Data: Array
+(
+)
+
+2025-10-10 05:54:34 - ERROR: Missing one or more required fields.
+2025-10-10 05:54:34 - ----- NEW REQUEST STARTED -----
+2025-10-10 05:54:34 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 152
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 0
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Tokyo
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-10 05:54:34 - GET Data: Array
+(
+)
+
+2025-10-10 05:54:34 - ERROR: Missing one or more required fields.
+2025-10-10 05:55:08 - ----- NEW REQUEST STARTED -----
+2025-10-10 05:55:08 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 114
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 339
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Tokyo
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-10 05:55:08 - GET Data: Array
+(
+)
+
+2025-10-10 05:55:08 - SUCCESS: Booking inserted successfully! ID: 39
+2025-10-10 06:06:58 - ----- NEW REQUEST STARTED -----
+2025-10-10 06:06:58 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => resort_2
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 400
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => North Carolina
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-10 06:06:58 - GET Data: Array
+(
+)
+
+2025-10-10 06:06:58 - SUCCESS: Booking inserted successfully! ID: 40
+2025-10-10 06:08:05 - ----- NEW REQUEST STARTED -----
+2025-10-10 06:08:05 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 10
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 323
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-10 06:08:05 - GET Data: Array
+(
+)
+
+2025-10-10 06:08:05 - SUCCESS: Booking inserted successfully! ID: 41
+2025-10-10 06:08:16 - ----- NEW REQUEST STARTED -----
+2025-10-10 06:08:16 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 10
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 323
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-10 06:08:16 - GET Data: Array
+(
+)
+
+2025-10-10 06:08:16 - SUCCESS: Booking inserted successfully! ID: 42
+2025-10-10 06:09:50 - ----- NEW REQUEST STARTED -----
+2025-10-10 06:09:50 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 10
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 323
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-10 06:09:50 - GET Data: Array
+(
+)
+
+2025-10-10 06:09:50 - SUCCESS: Booking inserted successfully! ID: 43
+2025-10-10 06:10:38 - ----- NEW REQUEST STARTED -----
+2025-10-10 06:10:38 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 15
+    [room_name] => Default Room
+    [place_type] => business
+    [price] => 0
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Business Center
+• Meeting Rooms
+• High-Speed WiFi
+• Concierge Service
+• Airport Shuttle
+)
+
+2025-10-10 06:10:38 - GET Data: Array
+(
+)
+
+2025-10-10 06:10:38 - ERROR: Missing one or more required fields.
+2025-10-10 06:10:47 - ----- NEW REQUEST STARTED -----
+2025-10-10 06:10:47 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 15
+    [room_name] => Default Room
+    [place_type] => business
+    [price] => 0
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Business Center
+• Meeting Rooms
+• High-Speed WiFi
+• Concierge Service
+• Airport Shuttle
+)
+
+2025-10-10 06:10:47 - GET Data: Array
+(
+)
+
+2025-10-10 06:10:47 - ERROR: Missing one or more required fields.
+2025-10-10 06:10:58 - ----- NEW REQUEST STARTED -----
+2025-10-10 06:10:58 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 15
+    [room_name] => Default Room
+    [place_type] => business
+    [price] => 0
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Business Center
+• Meeting Rooms
+• High-Speed WiFi
+• Concierge Service
+• Airport Shuttle
+)
+
+2025-10-10 06:10:58 - GET Data: Array
+(
+)
+
+2025-10-10 06:10:58 - ERROR: Missing one or more required fields.
+2025-10-10 06:11:27 - ----- NEW REQUEST STARTED -----
+2025-10-10 06:11:27 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 14
+    [room_name] => Default Room
+    [place_type] => hotel
+    [price] => 0
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Free WiFi
+• Air Conditioning
+• Room Service
+• Swimming Pool
+• Fitness Center
+)
+
+2025-10-10 06:11:27 - GET Data: Array
+(
+)
+
+2025-10-10 06:11:27 - ERROR: Missing one or more required fields.
+2025-10-10 06:15:00 - ----- NEW REQUEST STARTED -----
+2025-10-10 06:15:00 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 11
+    [room_name] => Default Room
+    [place_type] => business
+    [price] => 0
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Business Center
+• Meeting Rooms
+• High-Speed WiFi
+• Concierge Service
+• Airport Shuttle
+)
+
+2025-10-10 06:15:00 - GET Data: Array
+(
+)
+
+2025-10-10 06:15:00 - ERROR: Missing one or more required fields.
+2025-10-10 06:15:13 - ----- NEW REQUEST STARTED -----
+2025-10-10 06:15:13 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 11
+    [room_name] => Default Room
+    [place_type] => business
+    [price] => 0
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Business Center
+• Meeting Rooms
+• High-Speed WiFi
+• Concierge Service
+• Airport Shuttle
+)
+
+2025-10-10 06:15:13 - GET Data: Array
+(
+)
+
+2025-10-10 06:15:13 - ERROR: Missing one or more required fields.
+2025-10-10 06:15:15 - ----- NEW REQUEST STARTED -----
+2025-10-10 06:15:15 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => vacation_2
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 1899
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Interlaken, Switzerland
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-10 06:15:15 - GET Data: Array
+(
+)
+
+2025-10-10 06:15:15 - SUCCESS: Booking inserted successfully! ID: 44
+2025-10-10 06:15:18 - ----- NEW REQUEST STARTED -----
+2025-10-10 06:15:18 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => vacation_2
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 1899
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Interlaken, Switzerland
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-10 06:15:18 - GET Data: Array
+(
+)
+
+2025-10-10 06:15:18 - SUCCESS: Booking inserted successfully! ID: 45
+2025-10-10 06:19:30 - ----- NEW REQUEST STARTED -----
+2025-10-10 06:19:30 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 18
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 366
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Athens
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-10 06:19:30 - GET Data: Array
+(
+)
+
+2025-10-10 06:19:30 - SUCCESS: Booking inserted successfully! ID: 46
+2025-10-10 06:20:43 - ----- NEW REQUEST STARTED -----
+2025-10-10 06:20:43 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 1
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 6000
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Goa
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-10 06:20:43 - GET Data: Array
+(
+)
+
+2025-10-10 06:20:43 - SUCCESS: Booking inserted successfully! ID: 47
+2025-10-10 07:06:54 - ----- NEW REQUEST STARTED -----
+2025-10-10 07:06:54 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => hotel_3
+    [room_name] => Default Room
+    [place_type] => hotel
+    [price] => 149
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => North Carolina
+    [features] => • Free WiFi
+• Air Conditioning
+• Room Service
+• Swimming Pool
+• Fitness Center
+)
+
+2025-10-10 07:06:54 - GET Data: Array
+(
+)
+
+2025-10-10 07:06:54 - SUCCESS: Booking inserted successfully! ID: 48
+2025-10-10 07:09:01 - ----- NEW REQUEST STARTED -----
+2025-10-10 07:09:01 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 716
+    [room_name] => Default Room
+    [place_type] => hotel
+    [price] => 0
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Goa
+    [features] => • Free WiFi
+• Air Conditioning
+• Room Service
+• Swimming Pool
+• Fitness Center
+)
+
+2025-10-10 07:09:01 - GET Data: Array
+(
+)
+
+2025-10-10 07:09:01 - ERROR: Missing one or more required fields.
+2025-10-10 09:31:45 - ----- NEW REQUEST STARTED -----
+2025-10-10 09:31:45 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => resort_3
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 350
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Miami
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-10 09:31:45 - GET Data: Array
+(
+)
+
+2025-10-10 09:31:45 - SUCCESS: Booking inserted successfully! ID: 49
+2025-10-10 11:41:58 - ----- NEW REQUEST STARTED -----
+2025-10-10 11:41:58 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => vacation_3
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 2499
+    [check_in] => 2025-10-11
+    [check_out] => 2025-10-12
+    [location] => Maasai Mara, Kenya
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-10 11:41:58 - GET Data: Array
+(
+)
+
+2025-10-10 11:41:58 - SUCCESS: Booking inserted successfully! ID: 50
+2025-10-11 03:15:44 - ----- NEW REQUEST STARTED -----
+2025-10-11 03:15:44 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 27
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 0
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Athens
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-11 03:15:44 - GET Data: Array
+(
+)
+
+2025-10-11 03:15:44 - ERROR: Missing one or more required fields.
+2025-10-11 03:33:09 - ----- NEW REQUEST STARTED -----
+2025-10-11 03:33:09 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 23
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 528
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Athens
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-11 03:33:09 - GET Data: Array
+(
+)
+
+2025-10-11 03:33:09 - SUCCESS: Booking inserted successfully! ID: 51
+2025-10-11 03:33:14 - ----- NEW REQUEST STARTED -----
+2025-10-11 03:33:14 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 23
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 528
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Athens
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-11 03:33:14 - GET Data: Array
+(
+)
+
+2025-10-11 03:33:14 - SUCCESS: Booking inserted successfully! ID: 52
+2025-10-11 03:34:56 - ----- NEW REQUEST STARTED -----
+2025-10-11 03:34:56 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => hotel_6
+    [room_name] => Default Room
+    [place_type] => hotel
+    [price] => 99
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => City Center
+    [features] => • Free WiFi
+• Air Conditioning
+• Room Service
+• Swimming Pool
+• Fitness Center
+)
+
+2025-10-11 03:34:56 - GET Data: Array
+(
+)
+
+2025-10-11 03:34:56 - SUCCESS: Booking inserted successfully! ID: 53
+2025-10-11 04:36:38 - ----- NEW REQUEST STARTED -----
+2025-10-11 04:36:38 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 11
+    [room_name] => Default Room
+    [place_type] => hotel
+    [price] => 3783
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Athens
+    [features] => • Free WiFi
+• Air Conditioning
+• Room Service
+• Swimming Pool
+• Fitness Center
+)
+
+2025-10-11 04:36:38 - GET Data: Array
+(
+)
+
+2025-10-11 04:36:38 - SUCCESS: Booking inserted successfully! ID: 54
+2025-10-11 04:36:53 - ----- NEW REQUEST STARTED -----
+2025-10-11 04:36:53 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 13
+    [room_name] => Default Room
+    [place_type] => hotel
+    [price] => 3186
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Athens
+    [features] => • Free WiFi
+• Air Conditioning
+• Room Service
+• Swimming Pool
+• Fitness Center
+)
+
+2025-10-11 04:36:53 - GET Data: Array
+(
+)
+
+2025-10-11 04:36:53 - SUCCESS: Booking inserted successfully! ID: 55
+2025-10-11 04:41:18 - ----- NEW REQUEST STARTED -----
+2025-10-11 04:41:18 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 5
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 675
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Athens
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-11 04:41:18 - GET Data: Array
+(
+)
+
+2025-10-11 04:41:18 - SUCCESS: Booking inserted successfully! ID: 56
+2025-10-11 04:43:06 - ----- NEW REQUEST STARTED -----
+2025-10-11 04:43:06 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 11
+    [room_name] => Default Room
+    [place_type] => business
+    [price] => 501
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Athens
+    [features] => • Business Center
+• Meeting Rooms
+• High-Speed WiFi
+• Concierge Service
+• Airport Shuttle
+)
+
+2025-10-11 04:43:06 - GET Data: Array
+(
+)
+
+2025-10-11 04:43:06 - SUCCESS: Booking inserted successfully! ID: 57
+2025-10-11 04:49:01 - ----- NEW REQUEST STARTED -----
+2025-10-11 04:49:01 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 18
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 1173
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Athens
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-11 04:49:01 - GET Data: Array
+(
+)
+
+2025-10-11 04:49:01 - SUCCESS: Booking inserted successfully! ID: 58
+2025-10-11 04:49:35 - ----- NEW REQUEST STARTED -----
+2025-10-11 04:49:35 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 14
+    [room_name] => Default Room
+    [place_type] => business
+    [price] => 871
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Athens
+    [features] => • Business Center
+• Meeting Rooms
+• High-Speed WiFi
+• Concierge Service
+• Airport Shuttle
+)
+
+2025-10-11 04:49:35 - GET Data: Array
+(
+)
+
+2025-10-11 04:49:35 - SUCCESS: Booking inserted successfully! ID: 59
+2025-10-11 04:50:43 - ----- NEW REQUEST STARTED -----
+2025-10-11 04:50:43 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 14
+    [room_name] => Default Room
+    [place_type] => business
+    [price] => 871
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Athens
+    [features] => • Business Center
+• Meeting Rooms
+• High-Speed WiFi
+• Concierge Service
+• Airport Shuttle
+)
+
+2025-10-11 04:50:43 - GET Data: Array
+(
+)
+
+2025-10-11 04:50:43 - SUCCESS: Booking inserted successfully! ID: 60
+2025-10-11 04:57:07 - ----- NEW REQUEST STARTED -----
+2025-10-11 04:57:07 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 124
+    [room_name] => Default Room
+    [place_type] => hotel
+    [price] => 3341
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Tokyo
+    [features] => • Free WiFi
+• Air Conditioning
+• Room Service
+• Swimming Pool
+• Fitness Center
+)
+
+2025-10-11 04:57:07 - GET Data: Array
+(
+)
+
+2025-10-11 04:57:07 - SUCCESS: Booking inserted successfully! ID: 61
+2025-10-11 05:14:41 - ----- NEW REQUEST STARTED -----
+2025-10-11 05:14:41 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 119
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 474
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Tokyo
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-11 05:14:41 - GET Data: Array
+(
+)
+
+2025-10-11 05:14:41 - SUCCESS: Booking inserted successfully! ID: 62
+2025-10-11 05:15:50 - ----- NEW REQUEST STARTED -----
+2025-10-11 05:15:50 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 110
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 260
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Tokyo
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-11 05:15:50 - GET Data: Array
+(
+)
+
+2025-10-11 05:15:50 - SUCCESS: Booking inserted successfully! ID: 63
+2025-10-11 05:20:35 - ----- NEW REQUEST STARTED -----
+2025-10-11 05:20:35 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 110
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 260
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Tokyo
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-11 05:20:35 - GET Data: Array
+(
+)
+
+2025-10-11 05:20:35 - SUCCESS: Booking inserted successfully! ID: 64
+2025-10-11 05:22:15 - ----- NEW REQUEST STARTED -----
+2025-10-11 05:22:15 - POST Data: Array
+(
+    [user_id] => 1
+    [room_name] => Test Room
+    [place_id] => 1
+    [place_type] => hotel
+    [price] => 5000
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-14
+    [location] => Athens
+    [features] => Free WiFi
+)
+
+2025-10-11 05:22:15 - GET Data: Array
+(
+)
+
+2025-10-11 05:22:15 - SUCCESS: Booking inserted successfully! ID: 65
+2025-10-11 05:24:22 - ----- NEW REQUEST STARTED -----
+2025-10-11 05:24:22 - POST Data: Array
+(
+    [user_id] => 1
+    [room_name] => Test Room
+    [place_id] => 1
+    [place_type] => hotel
+    [price] => 5000
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-14
+    [location] => Athens
+    [features] => Free WiFi
+)
+
+2025-10-11 05:24:22 - GET Data: Array
+(
+)
+
+2025-10-11 05:24:22 - SUCCESS: Booking inserted successfully! ID: 66
+2025-10-11 05:25:45 - ----- NEW REQUEST STARTED -----
+2025-10-11 05:25:45 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 110
+    [room_name] => Default Room
+    [place_type] => vacation
+    [price] => 260
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Tokyo
+    [features] => • Full Kitchen
+• Living Area
+• Laundry Facilities
+• Parking
+• Pet Friendly
+)
+
+2025-10-11 05:25:45 - GET Data: Array
+(
+)
+
+2025-10-11 05:25:45 - SUCCESS: Booking inserted successfully! ID: 67
+2025-10-11 05:29:31 - ----- NEW REQUEST STARTED -----
+2025-10-11 05:29:31 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 120
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 1026
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Tokyo
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-11 05:29:31 - GET Data: Array
+(
+)
+
+2025-10-11 05:29:31 - SUCCESS: Booking inserted successfully! ID: 68
+2025-10-11 05:37:49 - ----- NEW REQUEST STARTED -----
+2025-10-11 05:37:49 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 120
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 1026
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Tokyo
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-11 05:37:49 - GET Data: Array
+(
+)
+
+2025-10-11 05:37:49 - SUCCESS: Booking inserted successfully! ID: 69
+2025-10-11 05:38:14 - ----- NEW REQUEST STARTED -----
+2025-10-11 05:38:14 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 119
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 656
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Tokyo
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-11 05:38:14 - GET Data: Array
+(
+)
+
+2025-10-11 05:38:14 - SUCCESS: Booking inserted successfully! ID: 70
+2025-10-11 05:53:36 - ----- NEW REQUEST STARTED -----
+2025-10-11 05:53:36 - POST Data: Array
+(
+    [user_id] => 138523524
+    [place_id] => 119
+    [room_name] => Default Room
+    [place_type] => resort
+    [price] => 765
+    [check_in] => 2025-10-12
+    [check_out] => 2025-10-13
+    [location] => Tokyo
+    [features] => • Beach Access
+• Spa Services
+• Multiple Restaurants
+• Water Sports
+• Kids Club
+)
+
+2025-10-11 05:53:36 - GET Data: Array
+(
+)
+
+2025-10-11 05:53:36 - SUCCESS: Booking inserted successfully! ID: 71
